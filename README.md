@@ -95,3 +95,4 @@ The entry tree requires at least 64 queries per child and uses search widths of 
 ## License
 
 See [LICENSE](LICENSE) for the Matrix license and [third_party/ngfix/LICENSE](third_party/ngfix/LICENSE) for the NGFix license. The WebVid vectors are distributed by the dataset provider.
+**If you incorporate any GPL-3.0-licensed code from this repository into a derivative work and distribute it, you must make the corresponding source code available under the GNU General Public License v3.0 (GPL-3.0).**
